@@ -1,11 +1,9 @@
 ## Olá, tudo bem? Seja bem vindo(a)!
 
-<div>
-  <a href="https://github.com/jothank">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=jothank&show_icons=true&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jothank&layout=compact&langs_count=10"/>
-</div>
-  
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=jothank&rank_icon=github&custom_title=My%20GitHub%20Status&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=jothank&rank_icon=github&custom_title=My%20GitHub%20Status&show_icons=true&include_all_commits=true&theme=dark)
+<br>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=jothank&langs_count=4&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=jothank&langs_count=4&theme=dark)
+
 ##
 
 <div> 
